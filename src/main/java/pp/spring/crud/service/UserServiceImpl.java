@@ -35,6 +35,7 @@ public class UserServiceImpl implements UserService{
     }
 
     @Transactional
+    @Override
     public void editUser(User changedUser) {
         userRepository.editUser(changedUser);
     }
